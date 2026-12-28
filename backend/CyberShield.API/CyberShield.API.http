@@ -1,0 +1,11 @@
+@CyberShield.API_HostAddress = http://localhost:5267
+
+GET {{CyberShield.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{CyberShield.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
